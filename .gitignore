@@ -1,11 +1,19 @@
 .env
 .env.*
 !.env.example
-__pycache__/
-*.pyc
 *.pem
 *.key
-.aws/
-*.log
-app.py.backup
-upload-test.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.coverage
+backup-member2/
+
+# Temporary test and backup files
+*.backup
+*-test.txt
+downloaded-test.txt
+test.txt
+backup-member2/
